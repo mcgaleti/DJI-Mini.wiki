@@ -11,4 +11,18 @@
 ![image](https://github.com/mcgaleti/DJI-Mini/assets/54999901/5c686149-f0a9-4f18-bc37-1946fba2b553)
 
 
+**Controller Stuff**
+
+![image](https://github.com/mcgaleti/DJI-Mini/assets/54999901/79a7206d-5dd4-44af-9d0b-d8ccc3066a9e)
+
+
+**Conditions to fly**
+Max Wind Speed: 10 m/s
+Keep 3m above water
+The max high altitude of the Drone is 4,000m / 13,000ft sea level
+Drone Weight 248g
+Max Distance: 18 km
+
+
+
 
